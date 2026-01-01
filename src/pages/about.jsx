@@ -76,6 +76,15 @@ const About = () => {
           </p>
         </motion.div>
 
+        {/* Profile Image */}
+        {/* <motion.div variants={childAnimation}>
+          <img
+            src="/images/bafrekauiux.avif"
+            alt="Babatunde Yusuf - Brand and Product Designer"
+            className="w-full max-w-[300px] rounded-xl object-cover"
+          />
+        </motion.div> */}
+
         {/* Bio Section */}
         <motion.div
           className="flex flex-col w-full gap-8"

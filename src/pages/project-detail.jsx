@@ -2,8 +2,9 @@ import React, { useEffect } from "react";
 import { useAnimation, motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import { useParams, useNavigate, Link } from "react-router-dom";
-import { projectDetails } from "../work/project-details";
+
 import SEO from "../components/seo";
+import { projectDetails } from "../work/project-details";
 import { createProjectSchema } from "../utils/structuredData";
 
 const ProjectDetail = () => {
@@ -150,7 +151,7 @@ const ProjectDetail = () => {
               Role
             </h3>
             <p className="text-[16px] md:text-[18px] text-black">
-              {project.role || "Brand & Graphic Design"}
+              {project.role || "Brand & Product Designer"}
             </p>
           </div>
 
@@ -159,7 +160,7 @@ const ProjectDetail = () => {
               Year
             </h3>
             <p className="text-[16px] md:text-[18px] text-black">
-              {project.year || "2023"}
+              {project.year || "2025"}
             </p>
           </div>
 
@@ -173,20 +174,26 @@ const ProjectDetail = () => {
           </div>
         </motion.div>
 
+        {/* Project Info II */}
+        <motion.div
+          className="grid grid-cols-1 gap-8 lg:gap-12"
+          variants={childAnimation}
+        >
+          <div className="flex flex-col gap-3">
+            <p className="text-[16px] md:text-[18px] text-black">
+              {project.tagline}
+            </p>
+          </div>
+        </motion.div>
+
         {/* Project Description */}
         <motion.div className="flex flex-col gap-6" variants={childAnimation}>
           <h2 className="text-[24px] md:text-[32px] font-bold">
             About the Project
           </h2>
           <div className="text-[16px] md:text-[18px] leading-[1.7] text-gray-700 space-y-4">
-            <p>
-              {project.description ||
-                `This project for ${project.title} involved creating a comprehensive brand identity that captures the essence of their vision. The design approach focused on clean aesthetics, modern typography, and a cohesive visual language.`}
-            </p>
-            <p>
-              {project.description2 ||
-                "Through careful attention to detail and strategic thinking, we crafted a brand that resonates with their target audience while standing out in the competitive landscape."}
-            </p>
+            <p>{project.description}</p>
+            <p>{project.descriptionII}</p>
           </div>
         </motion.div>
 
@@ -209,7 +216,6 @@ const ProjectDetail = () => {
           </motion.div>
         )}
 
-        {/* Additional Images */}
         {project.images && project.images.length > 0 && (
           <motion.div
             className="grid grid-cols-1 gap-5 md:grid-cols-2 md:gap-7"
@@ -218,12 +224,18 @@ const ProjectDetail = () => {
             {project.images.map((image, index) => (
               <div
                 key={index}
-                className="w-full aspect-[4/3] rounded-2xl overflow-hidden bg-gray-100"
+                className={[
+                  "w-full rounded-2xl overflow-hidden bg-gray-100",
+                  image.layout === "grid" && "",
+                  image.layout === "landscape" && "md:col-span-2",
+                ]
+                  .filter(Boolean)
+                  .join(" ")}
               >
                 <img
-                  src={image}
+                  src={image.src}
                   alt={`${project.title} ${index + 1}`}
-                  className="object-cover w-full h-full"
+                  className="object-cover w-full h-full\"
                 />
               </div>
             ))}
