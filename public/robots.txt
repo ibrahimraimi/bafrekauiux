@@ -1,0 +1,11 @@
+# Robots.txt for Babatunde Yusuf Portfolio
+# Allow all web crawlers to access all content
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://bafrekauiux.studio21.studio/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1
