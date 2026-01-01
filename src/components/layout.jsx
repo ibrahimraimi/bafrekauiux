@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import { Outlet, useLocation } from "react-router-dom";
+
 import Navbar from "../navbar/navbar";
 import Footer from "../footer/footer";
 import ShopBtn from "../footer/shop-button";
@@ -17,7 +18,7 @@ const Layout = () => {
   }, [pathname]);
 
   return (
-    <div className="flex relative flex-col">
+    <div className="relative flex flex-col">
       <Navbar />
       <main id="main-content">
         <Outlet />

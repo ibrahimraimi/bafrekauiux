@@ -57,12 +57,37 @@ const Footer = () => {
           </g>
         </svg>
 
-        <h4 className="text-[14px] md:w-40">© Babatunde Yusuf 2025</h4>
+        <h4 className="text-[14px] md:w-40">&copy; Babatunde Yusuf 2026</h4>
       </div>
       <div className="flex gap-[15px] text-[14px]">
-        <h4 className="cursor-pointer hover:text-black/50">Twitter</h4>
-        <h4 className="cursor-pointer hover:text-black/50">LinkedIn</h4>
-        <h4 className="cursor-pointer hover:text-black/50">Mail</h4>
+        <h4 className="cursor-pointer hover:text-black/50">
+          <a
+            href="https://twitter.com/bafrekauiux"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Twitter
+          </a>
+        </h4>
+        <h4 className="cursor-pointer hover:text-black/50">
+          <a
+            href="https://instagram.com/bafrekauiux"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram
+          </a>
+        </h4>
+        <h4 className="cursor-pointer hover:text-black/50">
+          <a
+            href="https://www.linkedin.com/in/babatunde-yusuf-bafreka-the-product-designer-uiux-435b982a2/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </h4>
+        {/* <h4 className="cursor-pointer hover:text-black/50"><a href="https://dribbble.com/bafrekauiux" target="_blank" rel="noopener noreferrer">Dribbble</a></h4> */}
       </div>
     </footer>
   );

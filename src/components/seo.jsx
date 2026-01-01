@@ -4,7 +4,7 @@ import { Helmet } from "react-helmet-async";
 const SEO = ({
   title = "Babatunde Yusuf - Brand & Product Designer",
   description = "Brand and product designer working with clients globally. Specializing in branding, product design, and design systems.",
-  image = "https://bafrekauiux.studio21.studio/og-image.jpg",
+  image = "https://bafrekauiux.studio21.studio/opengraph-image.png",
   url = "https://bafrekauiux.studio21.studio",
   type = "website",
   schemas = [],

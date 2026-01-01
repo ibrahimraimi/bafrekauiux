@@ -68,10 +68,11 @@ const About = () => {
             About Me
           </h1>
           <p className="text-[16px] md:text-[18px] lg:text-[20px] leading-[1.6] text-gray-700">
-            I'm Babatunde Yusuf, a brand and product designer dedicated to
-            creating meaningful visual experiences. With a passion for clean
-            aesthetics and thoughtful design, I help clients globally bring
-            their visions to life.
+            I'm Babatunde Yusuf, a product designer in Lagos, Nigeria.
+            Passionate about creating user-friendly & visually appealing design.
+            I'm a passionate and innovative product designer with a flair for
+            creating exceptional user experiences and a knack for turning ideas
+            into reality using the power of no-code solutions.
           </p>
         </motion.div>
 
@@ -83,14 +84,22 @@ const About = () => {
           <h2 className="text-[24px] md:text-[32px] font-bold">Background</h2>
           <div className="text-[16px] md:text-[18px] leading-[1.7] text-gray-700 space-y-4">
             <p>
-              With over a decade of experience in brand and graphic design, I
-              specialize in creating cohesive visual identities that resonate
-              with audiences and stand the test of time.
+              With a background in product design, I thrive on crafting digital
+              experiences that seamlessly blend aesthetics, functionality, and
+              user-centered design principles. My journey in the world of design
+              has equipped me with a keen eye for detail, a deep understanding
+              of user behavior, and the ability to transform complex concepts
+              into intuitive, visually appealing products.
             </p>
             <p>
-              My approach combines strategic thinking with creative execution,
-              ensuring every project not only looks beautiful but also serves
-              its intended purpose effectively.
+              What sets me apart is my expertise in no-code development. I
+              believe that technology should be accessible to all, regardless of
+              technical expertise. By harnessing the potential of no-code tools,
+              I bridge the gap between design and implementation, bringing
+              concepts to life without the need for traditional coding. My
+              proficiency in various no-code platforms empowers me to rapidly
+              prototype, iterate, and build functional applications that
+              resonate with users.
             </p>
           </div>
         </motion.div>
@@ -119,6 +128,12 @@ const About = () => {
             </span>
             <span className="bg-[#e8e5e480] rounded-full py-[8px] px-[16px]">
               Art Direction
+            </span>
+            <span className="bg-[#e8e5e480] rounded-full py-[8px] px-[16px]">
+              Web3 Design
+            </span>
+            <span className="bg-[#e8e5e480] rounded-full py-[8px] px-[16px]">
+              No-Code Development
             </span>
           </div>
         </motion.div>
@@ -156,46 +171,56 @@ const About = () => {
             <div className="flex flex-col gap-2">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <h3 className="text-[18px] md:text-[20px] font-semibold">
-                  Independent Designer
+                  Pickgo Courier App
                 </h3>
                 <span className="text-[14px] md:text-[16px] text-gray-600">
-                  2018 - Present
+                  UIUX Designer · Remote · May 2025 - Present
                 </span>
               </div>
-              <p className="text-[16px] text-gray-700 leading-[1.6]">
-                Working with clients globally on brand identity, product design,
-                and design systems.
-              </p>
             </div>
 
             <div className="flex flex-col gap-2">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <h3 className="text-[18px] md:text-[20px] font-semibold">
-                  Senior Brand Designer
+                  Ubiti Fiat App
                 </h3>
                 <span className="text-[14px] md:text-[16px] text-gray-600">
-                  2015 - 2018
+                  UIUX Designer · Remote · April 2025 - Present
                 </span>
               </div>
-              <p className="text-[16px] text-gray-700 leading-[1.6]">
-                Led brand design initiatives for high-profile clients across
-                fashion, technology, and lifestyle sectors.
-              </p>
             </div>
 
             <div className="flex flex-col gap-2">
               <div className="flex flex-wrap items-start justify-between gap-2">
                 <h3 className="text-[18px] md:text-[20px] font-semibold">
-                  Product Designer
+                  Puxpay Fiat App
                 </h3>
                 <span className="text-[14px] md:text-[16px] text-gray-600">
-                  2012 - 2015
+                  UIUX Designer · Remote · April 2025 - Present
                 </span>
               </div>
-              <p className="text-[16px] text-gray-700 leading-[1.6]">
-                Created visual content and brand materials for diverse clients
-                in agency environment.
-              </p>
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <h3 className="text-[18px] md:text-[20px] font-semibold">
+                  Pgold Fintech App
+                </h3>
+                <span className="text-[14px] md:text-[16px] text-gray-600">
+                  UIUX Designer · Remote · Dec 2024 - March 2025
+                </span>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-2">
+              <div className="flex flex-wrap items-start justify-between gap-2">
+                <h3 className="text-[18px] md:text-[20px] font-semibold">
+                  Cabz UK Ride Service App
+                </h3>
+                <span className="text-[14px] md:text-[16px] text-gray-600">
+                  UIUX Designer · Remote · Dec 2024 - February 2025
+                </span>
+              </div>
             </div>
           </div>
         </motion.div>

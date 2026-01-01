@@ -11,9 +11,9 @@ const NotFound = lazy(() => import("./pages/not-found"));
 
 // Loading fallback component
 const LoadingFallback = () => (
-  <div className="min-h-screen flex items-center justify-center">
-    <div className="text-center space-y-4">
-      <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-black mx-auto"></div>
+  <div className="flex items-center justify-center min-h-screen">
+    <div className="space-y-4 text-center">
+      <div className="w-12 h-12 mx-auto border-b-2 border-black rounded-full animate-spin"></div>
       <p className="text-gray-600 text-[14px]">Loading...</p>
     </div>
   </div>
