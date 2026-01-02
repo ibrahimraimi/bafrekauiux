@@ -8,7 +8,9 @@ export const projectDetails = [
     description: `
     Financial  management app designed to budget, track expenses, or plan for the future, our app provides a user-friendly interface and powerful features to support your financial goals.`,
 
-    descriptionII: `In conclusion, designing a financial management budget app with a strong emphasis on both UI (User Interface) and UX (User Experience) is crucial for ensuring the app's success and user adoption. A well-designed UI not only makes the app visually appealing but also simplifies complex financial information, ensuring users can easily track and manage their budgets without feeling overwhelmed. On the other hand, an intuitive and thoughtful UX enhances usability by providing clear navigation, personalized features, and responsive design that adapts to users' needs and preferences.  The key to a successful financial app lies in understanding the user's goals, habits, and pain points, and addressing them through smooth interactions and seamless functionality. Offering actionable insights, data visualization, and features like goal-setting or reminders can empower users to take control of their finances and make informed decisions. Ultimately, a combination of an aesthetically pleasing interface and a user-centered experience creates an engaging and reliable platform that encourages financial well-being and long-term user retention.`,
+    year: "Feb 5, 2025",
+
+    conclusion: `In conclusion, designing a financial management budget app with a strong emphasis on both UI (User Interface) and UX (User Experience) is crucial for ensuring the app's success and user adoption. A well-designed UI not only makes the app visually appealing but also simplifies complex financial information, ensuring users can easily track and manage their budgets without feeling overwhelmed. On the other hand, an intuitive and thoughtful UX enhances usability by providing clear navigation, personalized features, and responsive design that adapts to users' needs and preferences.  The key to a successful financial app lies in understanding the user's goals, habits, and pain points, and addressing them through smooth interactions and seamless functionality. Offering actionable insights, data visualization, and features like goal-setting or reminders can empower users to take control of their finances and make informed decisions. Ultimately, a combination of an aesthetically pleasing interface and a user-centered experience creates an engaging and reliable platform that encourages financial well-being and long-term user retention.`,
     available: true,
     images: [
       { src: "/images/munii/munii-1.webp?scale-down-to=1024", layout: "grid" },
@@ -76,31 +78,129 @@ export const projectDetails = [
     available: true,
   },
   {
-    img: "https://framerusercontent.com/modules/assets/XuzMZ3Z1QQHKltPqRjzGnsWs27M~Jq48dGctHPeHtnn90xE_Aem-3HQJB_aNVwfu2fao5Ok.mp4",
-    title: "Propeller",
-    link: "",
-    video: true,
-    available: true,
-  },
-  {
-    img: "	https://framerusercontent.com/images/3WALBX7nnuG7p85CLjlVmWPDHw.jpg?scale-down-to=1024",
-    title: "Schuh",
+    img: "/images/pryme/pryme.webp?scale-down-to=1024",
+    title: "Pryme",
+    tagline: "Fintech Paid Project - Logo, Mobile App UI Version 1",
+    description: `This fintech app is a feature-rich financial management platform designed to empower users to take control of their personal finances. The app simplifies bill payment, virtual card feature, track card spending and many more. With an intuitive user interface and advanced functionality, it serves as a one-stop solution for managing expenses, tracking budgets, and automating financial goals.`,
+    conclusion: `The result is a feature-rich, secure, and user-friendly fintech app that empowers users to take control of their financial lives. By integrating diverse features like budgeting, automation, bill payments, and expense tracking into a cohesive platform, the app offers convenience, transparency, and peace of mind.`,
+    year: "Dec 16, 2025",
+    images: [
+      { src: "/images/pryme/pryme-1.avif?scale-down-to=1024", layout: "grid" },
+      { src: "/images/pryme/pryme-2.webp?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/pryme/pryme-3.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/pryme/pryme-4.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      { src: "/images/pryme/pryme-5.webp?scale-down-to=1024", layout: "grid" },
+      { src: "/images/pryme/pryme-6.webp?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/pryme/pryme-7.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      { src: "/images/pryme/pryme-8.webp?scale-down-to=1024", layout: "grid" },
+      { src: "/images/pryme/pryme-9.webp?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/pryme/pryme-10.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+    ],
     link: "",
     video: false,
     available: true,
   },
   {
-    img: "https://framerusercontent.com/images/e3moUZXfgtjYQY4ILakIMaz4n7s.jpg?scale-down-to=512",
-    title: "Paperstreet",
+    img: "/images/aimee.avif?scale-down-to=1024",
+    title: "Aimee App",
+    tagline: "Financial And Expenses Management App ",
+    year: "Apr 3, 2025",
+    description:
+      "Aimee is a modern financial management app designed to help users track expenses, set budgets, and achieve financial goals with ease. With an intuitive UI, real-time analytics, and AI-powered insights,",
+    descriptionII:
+      "is a modern financial management app designed to help users track expenses, set budgets, and achieve financial goals with ease. With an intuitive UI, real-time analytics, and AI-powered insights,",
     link: "",
     video: false,
     available: true,
   },
   {
-    img: "https://framerusercontent.com/modules/assets/SGjFvgcbK7s4yKh0xwuNjriMNII~5SCIlrVv6SNR5PFMjsMv3qAIi3sYsG2gjdlB0qM-tng.mp4",
-    title: "OH.SUPPLY",
+    img: "/images/cabz/cabz.avif?scale-down-to=512",
+    title: "Cabz Ride UK",
+    tagline: "Ride ( Customer & Driver's App ) - Paid Project",
+    year: "Feb 2, 2025",
+    description:
+      "Cabz is a fast, reliable, and affordable ride-hailing service designed to make commuting across the UK seamless. Whether you need a quick ride to work, a premium chauffeur experience, or an eco-friendly option, SwiftRide connects you with professional drivers in just a few taps.",
+    conclusion:
+      "The app features a sleek, intuitive interface with real-time tracking, easy ride requests, and interactive maps. The user experience is designed to be smooth, from booking to drop-off, ensuring a stress-free journey for passengers.",
+    images: [
+      { src: "/images/cabz/cabz-1.webp?scale-down-to=1024", layout: "grid" },
+      { src: "/images/cabz/cabz-2.webp?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/cabz/cabz-3.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/cabz/cabz-4.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+      { src: "/images/cabz/cabz-5.avif?scale-down-to=1024", layout: "grid" },
+      { src: "/images/cabz/cabz-6.avif?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/cabz/cabz-7.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/cabz/cabz-8.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/cabz/cabz-9.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/cabz/cabz-10.avif?scale-down-to=1024",
+        layout: "landscape",
+      },
+    ],
     link: "",
-    video: true,
+    video: false,
+    available: true,
+  },
+  {
+    img: "/images/wepay/wepay.webp?scale-down-to=1024",
+    title: "Wepay",
+    tagline: "Paid Project - Logo, Mobile App UI, and Landing Page",
+    description:
+      "A financial platform that ehnaces users to use Virtual Card, QR Code payments, Send & Receive Money and many more...",
+    year: "Oct 4, 2024",
+    images: [
+      { src: "/images/wepay/wepay-1.webp?scale-down-to=1024", layout: "grid" },
+      { src: "/images/wepay/wepay-2.avif?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/wepay/wepay-3.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      {
+        src: "/images/wepay/wepay-4.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      { src: "/images/wepay/wepay-5.webp?scale-down-to=1024", layout: "grid" },
+      { src: "/images/wepay/wepay-6.webp?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/wepay/wepay-7.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+      { src: "/images/wepay/wepay-8.avif?scale-down-to=1024", layout: "grid" },
+      { src: "/images/wepay/wepay-9.avif?scale-down-to=1024", layout: "grid" },
+      {
+        src: "/images/wepay/wepay-10.webp?scale-down-to=1024",
+        layout: "landscape",
+      },
+    ],
+    link: "",
+    video: false,
     available: true,
   },
   {

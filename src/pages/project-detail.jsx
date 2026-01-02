@@ -242,6 +242,14 @@ const ProjectDetail = () => {
           </motion.div>
         )}
 
+        {/* Project Description Conclusion */}
+        <motion.div className="flex flex-col gap-6" variants={childAnimation}>
+          <h2 className="text-[24px] md:text-[32px] font-bold">Conclusion</h2>
+          <div className="text-[16px] md:text-[18px] leading-[1.7] text-gray-700 space-y-4">
+            <p>{project.conclusion}</p>
+          </div>
+        </motion.div>
+
         {/* External Link */}
         {project.link && project.available && (
           <motion.div variants={childAnimation}>
